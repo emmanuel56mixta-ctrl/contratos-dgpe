@@ -33,7 +33,7 @@
   <div class="help-box" style="margin-bottom: 20px;">
     <strong>Copia con montos ajustados:</strong>
     DMD <strong>$13,248.00</strong> mensuales · Robótica <strong>$14,668.00</strong> mensuales.
-    Incluye la actualización de la cláusula primera y validación de firmas. La versión principal permanece sin cambios.
+    Incluye actualización de la cláusula primera, validación de firmas y fechas de Excel. La versión principal permanece sin cambios.
   </div>
 
   <!-- TABS -->
@@ -63,7 +63,7 @@
       <div class="help-box" style="margin-top: 16px;">
         <strong>Columnas esperadas (en este orden):</strong>
         Nombre completo · Número DGPE · Fecha inicio · Fecha fin · Fecha firma.
-        Las fechas en formato <code>AAAA-MM-DD</code> (ej. <code>2026-05-01</code>).
+        Se aceptan fechas de Excel y texto en <code>DD/MM/AA</code>, <code>DD/MM/AAAA</code> o <code>AAAA-MM-DD</code> (ej. <code>16/01/27</code>).
       </div>
     </div>
 
@@ -195,17 +195,17 @@
             <tr>
               <td><strong>Fecha inicio</strong></td>
               <td><code>2026-05-01</code></td>
-              <td>Formato AAAA-MM-DD</td>
+              <td>Fecha de Excel o DD/MM/AA, DD/MM/AAAA, AAAA-MM-DD</td>
             </tr>
             <tr>
               <td><strong>Fecha fin</strong></td>
               <td><code>2026-07-31</code></td>
-              <td>Formato AAAA-MM-DD</td>
+              <td>Fecha de Excel o DD/MM/AA, DD/MM/AAAA, AAAA-MM-DD</td>
             </tr>
             <tr>
               <td><strong>Fecha firma</strong></td>
               <td><code>2026-04-30</code></td>
-              <td>Formato AAAA-MM-DD</td>
+              <td>Fecha de Excel o DD/MM/AA, DD/MM/AAAA, AAAA-MM-DD</td>
             </tr>
           </tbody>
         </table>
@@ -242,6 +242,7 @@
 <script src="../js/ui.js"></script>
 <script src="compatibilidad-nombres.js?v=20261201"></script>
 <script src="actualizacion-contractual.js?v=20261201"></script>
+<script src="fechas-excel.js?v=20261201b"></script>
 
 </body>
 </html>
