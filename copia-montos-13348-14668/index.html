@@ -19,7 +19,7 @@
   <div class="header-content">
     <div>
       <div class="header-title">Generador de Contratos DGPE</div>
-      <div class="header-subtitle">Copia de trabajo — actualización contractual 01/12/2026 · DMD y Robótica</div>
+      <div class="header-subtitle">Copia de trabajo — actualización contractual 03/12/2026 · DMD y Robótica</div>
     </div>
     <div class="header-meta">
       Secretaría de Educación<br>
@@ -33,7 +33,7 @@
   <div class="help-box" style="margin-bottom: 20px;">
     <strong>Copia con montos ajustados:</strong>
     DMD <strong>$13,248.00</strong> mensuales · Robótica <strong>$14,668.00</strong> mensuales.
-    Incluye actualización de la cláusula primera, validación de firmas y fechas de Excel. La versión principal permanece sin cambios.
+    Incluye actualización de la cláusula primera, validación de firmas, fechas de Excel y honorarios por quincenas y meses completos. La versión principal permanece sin cambios.
   </div>
 
   <!-- TABS -->
@@ -82,7 +82,7 @@
               <th>Prestador</th>
               <th>DGPE</th>
               <th>Vigencia</th>
-              <th class="text-right">Meses</th>
+              <th class="text-right">Meses pagados</th>
               <th>Firma</th>
             </tr>
           </thead>
@@ -216,13 +216,13 @@
       <h2 class="card-title">Cálculos automáticos</h2>
       <p>El sistema calcula automáticamente:</p>
       <ul style="margin: 12px 0 0 20px; line-height: 1.8;">
-        <li><strong>Monto total</strong> = monto mensual × cantidad de meses cubiertos por la vigencia</li>
+        <li><strong>Monto total</strong> = suma de los meses completos y las quincenas (50 % del monto mensual). Se admiten meses completos, del 1 al 15 y del 16 al último día del mes. Otras fechas de corte se marcan como error para evitar cálculos no autorizados.</li>
         <li><strong>IVA</strong> = monto base × 16%</li>
         <li><strong>ISR</strong> = monto base × porcentaje del régimen de la persona (1.25% o 10%)</li>
         <li><strong>Neto a pagar</strong> = monto base + IVA − ISR</li>
         <li><strong>Conversión a letras</strong> en español</li>
         <li><strong>Vigencia legal</strong> con día 1 = "primero"</li>
-        <li><strong>Mes o periodo de pago</strong> según los meses cubiertos</li>
+        <li><strong>Mes o periodo de pago</strong> redacción automática de cada quincena y de los meses completos consecutivos, con base, IVA, ISR y neto.</li>
       </ul>
     </div>
 
@@ -243,6 +243,7 @@
 <script src="compatibilidad-nombres.js?v=20261201"></script>
 <script src="actualizacion-contractual.js?v=20261201"></script>
 <script src="fechas-excel.js?v=20261201c"></script>
+<script src="honorarios-periodos.js?v=20261203"></script>
 
 </body>
 </html>
